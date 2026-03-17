@@ -1,0 +1,32 @@
+(venv) vyacheslavkurenkov@Slava faulty-steel-plates % python defect_detection.py
+Точность (Accuracy): 0.7918
+
+Classification Report:
+
+              precision    recall  f1-score   support
+
+       Bumps       0.72      0.68      0.70        81
+   Dirtiness       0.82      0.82      0.82        11
+    K_Scatch       0.97      0.92      0.95        78
+Other_Faults       0.73      0.79      0.75       135
+      Pastry       0.58      0.59      0.58        32
+      Stains       0.92      0.86      0.89        14
+   Z_Scratch       0.97      0.92      0.95        38
+
+    accuracy                           0.79       389
+   macro avg       0.82      0.80      0.81       389
+weighted avg       0.80      0.79      0.79       389
+
+
+Топ-10 важных признаков:
+Log_X_Index              0.197369
+TypeOfSteel_A400         0.160299
+TypeOfSteel_A300         0.106068
+Pixels_Areas             0.055417
+Steel_Plate_Thickness    0.045918
+LogOfAreas               0.041464
+Orientation_Index        0.034014
+Length_of_Conveyer       0.031358
+Sum_of_Luminosity        0.025405
+Edges_Y_Index            0.024712
+dtype: float32
